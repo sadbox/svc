@@ -4,4 +4,5 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml': []
-dependencies: {}
+    '.github/workflows/dep-review-trigger.yaml': []
+    '.github/workflows/dep-review.yaml': []
