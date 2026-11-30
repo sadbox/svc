@@ -6,4 +6,3 @@ workflows:
     '.github/workflows/ci.yml': []
     '.github/workflows/dep-review-trigger.yaml': []
     '.github/workflows/dep-review.yaml': []
-dependencies: {}
