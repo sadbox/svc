@@ -37,6 +37,9 @@ cd telemetry && go vet ./... && go test -race -count=1 ./...   # telemetry
   - `lint`: actionlint, zizmor and whichever of its other linters apply, plus the lockfile check
     `gh actions-lock --verify`.
 - `.github/workflows/actions.lock` is generated. Do not edit it by hand; run `gh actions-lock`.
+  It has no `dependencies:` line while no workflow uses an action: Dependabot writes it that way,
+  `gh actions-lock` accepts it, and with the line (`dependencies: {}`, as a first run of the tool
+  writes it) every Dependabot pin bump deletes it, which the dep-review gate hands to a person.
 - `.github/dependabot.yml`: daily, for both modules and for GitHub Actions; version updates wait out a
   3-day cooldown. `go.opentelemetry.io/*` updates in `telemetry` come as one grouped PR.
 - Releases are git tags, one series per module: `vX.Y.Z` on `main` for the root module,
