@@ -16,7 +16,7 @@ jobs:
   # OpenTelemetry dependencies). The services' Go (their golang build
   # image), not go.mod's minimum.
   go:
-    uses: sadbox/ci/.github/workflows/go.yml@d22f8f95bcc884ba539ce3f53c552823cff3230d # v0.6.0
+    uses: sadbox/ci/.github/workflows/go.yml@684ed7e7cd45790b64f189b4bce005caa79a0d09 # v0.8.0
     permissions:
       contents: read
     with:
@@ -27,6 +27,6 @@ jobs:
   # sadbox/ci's linters (actionlint, zizmor, and whichever others apply)
   # and the lockfile check, gh actions-lock --verify.
   lint:
-    uses: sadbox/ci/.github/workflows/lint.yml@359d60377cc875e8370724de433e72493c6d33b1 # v0.2.0
+    uses: sadbox/ci/.github/workflows/lint.yml@684ed7e7cd45790b64f189b4bce005caa79a0d09 # v0.8.0
     permissions:
       contents: read
