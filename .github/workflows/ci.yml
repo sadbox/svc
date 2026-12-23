@@ -27,6 +27,6 @@ jobs:
   # sadbox/ci's linters (actionlint, zizmor, and whichever others apply)
   # and the lockfile check, gh actions-lock --verify.
   lint:
-    uses: sadbox/ci/.github/workflows/lint.yml@7b788dd697e1f5b2ac582cd9e866e9be9eefc098 # v0.8.1
+    uses: sadbox/ci/.github/workflows/lint.yml@e8f0b868163bc4b3291452f5221a68d29b5c5e5f # v0.8.2
     permissions:
       contents: read
