@@ -203,7 +203,7 @@ bump may break the API). Services pin a release in their `go.mod`, like
 any other dependency, and Dependabot (gomod) proposes the bumps.
 
 The `go` line in `go.mod` is 1.26, the lowest every service is on, not the
-services' build image (Go 1.27.4), so a service can import a release before
+services' build image (Go 1.27.5), so a service can import a release before
 moving its own `go` line. CI tests with the build image's Go.
 
 ## License
