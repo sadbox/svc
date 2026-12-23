@@ -33,7 +33,7 @@ cd telemetry && go vet ./... && go test -race -count=1 ./...   # telemetry
 - `.github/workflows/ci.yml` is the only workflow. It runs on pull requests and on pushes to `main`.
   Both jobs call reusable workflows from `sadbox/ci`, pinned by commit SHA:
   - `go`: gofmt, go vet, `go test -race`, golangci-lint and govulncheck, on linux/amd64 and
-    linux/arm64, for both modules (`modules: ". telemetry"`), with Go 1.27.4 and `-count=1`.
+    linux/arm64, for both modules (`modules: ". telemetry"`), with Go 1.27.5 and `-count=1`.
   - `lint`: actionlint, zizmor and whichever of its other linters apply, plus the lockfile check
     `gh actions-lock --verify`.
 - `.github/workflows/actions.lock` is generated. Do not edit it by hand; run `gh actions-lock`.
